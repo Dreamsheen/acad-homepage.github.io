@@ -1,0 +1,77 @@
+zh-CN:
+  path: "/"
+  label: 中文
+  og_locale: zh_CN
+  site_label: 个人学术主页
+  home: 首页
+  navigation: 主导航
+  language_switch: 切换语言
+  skip_to_content: 跳到正文
+  back_to_top: 返回顶部
+  profile: 个人资料
+  portrait_alt: "%name%的头像"
+  contact: 联系方式和学术资料
+  email: 学术邮箱
+  cv: 个人简历 PDF
+  overview: 个人简介
+  research_interests: 研究方向
+  projects: 科研项目
+  contribution: 个人工作
+  methods: 方法与工具
+  list_separator: "、"
+  detail_separator: "，"
+  research_outputs: 论文与专利
+  education_and_service: 教育与校园服务
+  education: 教育背景
+  campus_service: 校园服务
+  honors_and_skills: 荣誉与技能
+  honors: 荣誉与奖学金
+  skills: 技术与证书
+
+en:
+  path: "/en/"
+  label: English
+  og_locale: en_US
+  site_label: Academic Homepage
+  home: Home
+  navigation: Main navigation
+  language_switch: Language
+  skip_to_content: Skip to content
+  back_to_top: Back to top
+  profile: Profile
+  portrait_alt: "Portrait of %name%"
+  contact: Contact and academic profiles
+  email: Academic email
+  cv: CV (PDF)
+  overview: About me
+  research_interests: Research Interests
+  projects: Research Projects
+  contribution: My contribution
+  methods: Methods and tools
+  list_separator: ", "
+  detail_separator: " — "
+  research_outputs: Publications and Patents
+  education_and_service: Education and Campus Service
+  education: Education
+  campus_service: Campus Service
+  honors_and_skills: Awards and Skills
+  honors: Honors and Scholarships
+  skills: Technical Skills and Certificates
+  institutions:
+    哈尔滨工业大学: Harbin Institute of Technology
+    山东科技大学: Shandong University of Science and Technology
+  roles:
+    学生负责人: Student project lead
+    学生成员: Student team member
+    主要学生成员: Core student team member
+    第一作者: First author
+    第二作者: Second author
+    第三作者: Third author
+    第二发明人（学生一作）: Second inventor (first-listed student inventor)
+    学生一作: First-listed student inventor
+  statuses:
+    已发表: Published
+    已录用: Accepted
+    审稿中: Under review
+    已授权: Granted
+    实质审查中: Under substantive examination

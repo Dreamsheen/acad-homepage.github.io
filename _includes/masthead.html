@@ -1,16 +1,26 @@
-<div class="masthead">
+<header class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Homepage</a></li>
-          {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+    <a class="site-brand" href="{{ section_path }}#top">{{ labels.home | escape }}</a>
+    <nav class="masthead__menu" aria-label="{{ labels.navigation | escape }}">
+      <ul>
+        {% for link in site.data.navigation.main %}
+        <li><a href="{{ section_path | append: link.url | escape }}">{{ link[language] | default: link.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% if profile_page %}
+    <nav class="language-switch" aria-label="{{ labels.language_switch | escape }}">
+      {% for version in site.data.languages %}
+      {% assign code = version[0] %}
+      {% assign settings = version[1] %}
+      {% if code == language %}
+      <span lang="{{ code | escape }}" aria-current="page">{{ settings.label | escape }}</span>
+      {% else %}
+      {% assign version_index = settings.path | remove_first: "/" | append: "index.html" %}
+      <a href="{{ homepage_path | append: version_index | escape }}" lang="{{ code | escape }}" hreflang="{{ code | escape }}">{{ settings.label | escape }}</a>
+      {% endif %}
+      {% endfor %}
+    </nav>
+    {% endif %}
   </div>
-</div>
+</header>

@@ -1,0 +1,207 @@
+research_interests:
+  - title: 综合能源系统调度优化
+    summary: 厂级热电联产、多级抽汽负荷分配与协调控制
+    en:
+      title: Optimal scheduling of integrated energy systems
+      summary: Plant-level cogeneration, load allocation across steam extraction stages, and coordinated control
+  - title: 源荷不确定性预测
+    summary: 风电出力、热负荷与海洋潮汐的时间序列预测
+    en:
+      title: Forecasting under supply and demand uncertainty
+      summary: Time-series forecasting of wind power output, heating loads, and ocean tides
+  - title: 动力机械控制与故障诊断
+    summary: 循环冷却系统优化、汽轮机状态监测与故障预警
+    en:
+      title: Power machinery control and fault diagnosis
+      summary: Optimization of circulating cooling systems, steam turbine condition monitoring, and early fault warning
+
+projects:
+  - title: 沿海燃煤火电机组开式循环冷却系统节能优化方法研究
+    period: "2025.01 起"
+    role: 学生负责人
+    summary: 研究沿海电厂开式循环冷却系统的节能优化，涵盖多子系统耦合控制、机泵组合与海洋潮汐能利用。
+    contribution: 负责前期项目申报，使用 Python 开发潮汐变化预测算法，并研究考虑潮汐利用的冷却系统控制优化方法。
+    methods: [潮汐预测, 协调控制, Python]
+    en:
+      title: Energy-Saving Optimization of Open-Cycle Cooling Systems for Coastal Coal-Fired Power Units
+      period: Started Jan 2025
+      summary: Studied how to reduce energy use in open-cycle cooling systems at coastal power plants through coupled control of subsystems, pump configurations, and the use of tidal energy.
+      contribution: Prepared the initial project proposal, developed a tidal forecasting algorithm in Python, and studied how to optimize cooling system control by accounting for tides.
+      methods: [Tidal forecasting, Coordinated control, Python]
+  - title: 厂级热电综合能源系统供汽优化与自动控制研究
+    period: "2024.06 起"
+    role: 学生负责人
+    summary: 面向同时承担电负荷、工业供汽与居民采暖的热电联产机组，研究机组间及多级抽汽节点间的负荷分配。
+    contribution: 分析机组热力特性并计算不同抽汽节点的热耗，使用 Python 研究多机多级热电联供优化算法，结合现场需求改进协调控制策略。
+    methods: [热力分析, 负荷优化, Python]
+    en:
+      title: Steam Supply Optimization and Automatic Control for Plant-Level Integrated Heat and Power Systems
+      period: Started Jun 2024
+      summary: Studied load allocation across cogeneration units and multiple steam extraction points for plants serving electricity demand, industrial steam demand, and residential heating.
+      contribution: Analyzed the units' thermodynamic characteristics and estimated heat consumption at different extraction points. Used Python to study optimization algorithms for multi-unit, multistage cogeneration and refined coordinated control strategies based on plant requirements.
+      methods: [Thermodynamic analysis, Load optimization, Python]
+  - title: 沿海二次再热百万机组开式循环冷却系统优化关键技术研究及应用
+    period: "2020.10–2025.06"
+    role: 学生成员
+    summary: 研究与海水脱硫耦合的开式循环冷却系统，涉及冷端系统、凝汽器、抽真空系统和低压缸。
+    contribution: 使用 MATLAB 优化循泵组合，使用 Python 开展机组经济背压计算，参与项目材料编写及电力建设科学技术奖申报。
+    methods: [循泵组合, 经济背压, MATLAB]
+    en:
+      title: Key Optimization Technologies and Applications for Open-Cycle Cooling in Coastal 1,000 MW Double-Reheat Units
+      summary: Studied open-cycle cooling integrated with seawater flue gas desulfurization, covering the cold-end system, condenser, vacuum extraction system, and low-pressure turbine section.
+      contribution: Used MATLAB to optimize circulating water pump combinations and Python to calculate the economically optimal turbine back pressure. Helped prepare project documentation and the application for the Electric Power Construction Science and Technology Award.
+      methods: [Circulating pump combinations, Economically optimal back pressure, MATLAB]
+  - title: 发电机组智能巡检机器人系统研究与应用
+    period: "2023.10–2024.12"
+    role: 主要学生成员
+    summary: 项目涉及巡检点位与路径规划、红外及声纹信息采集，以及故障诊断和预警。
+    contribution: 使用 Python 和 PyTorch 参与完善故障诊断专家系统，协助实现巡检数据、现场 DCS 与诊断系统之间的实时通信，并编写各阶段材料。
+    methods: [故障诊断, 数据挖掘, PyTorch]
+    en:
+      title: Development and Application of an Intelligent Robotic Inspection System for Power Generating Units
+      summary: The project covered inspection point selection and route planning, infrared and acoustic signature data acquisition, fault diagnosis, and early warning.
+      contribution: Used Python and PyTorch to improve a fault diagnosis expert system, helped implement real-time communication between the inspection system, the on-site distributed control system (DCS), and the diagnostic system, and prepared documentation at each project stage.
+      methods: [Fault diagnosis, Data mining, PyTorch]
+
+research_outputs:
+  - title: 期刊论文
+    en:
+      title: Journal Articles
+    entries:
+      - title: A wind power prediction method fusing deep learning with rolling adaptive successive variational mode decomposition
+        language: en
+        venue: Renewable Energy
+        reference: "2026 · 125223"
+        role: 第一作者
+        status: 已发表
+        url: https://doi.org/10.1016/j.renene.2026.125223
+      - title: 多级抽汽热电联产机组的负荷优化分配方法
+        venue: 汽轮机技术
+        reference: "2025 · 67(4)"
+        role: 第一作者
+        status: 已发表
+        en:
+          title: Optimal Load Allocation for Combined Heat and Power Units with Multistage Steam Extraction
+          venue: Turbine Technology
+      - title: Electric Thermal Balance Control Method of Plant Level Integrated Energy Systems Based on Robust Linear Optimization With Probability Density Bias Prediction Characteristics
+        language: en
+        venue: "IET Generation, Transmission & Distribution"
+        reference: "2025"
+        role: 第二作者
+        status: 已发表
+        url: https://doi.org/10.1049/gtd2.70051
+      - title: A novel power system frequency regulation strategy considering the dynamic energy storage characteristics of superheated steam in AGC units
+        language: en
+        venue: Electric Power Systems Research
+        role: 第二作者
+        status: 已录用
+      - title: Online monitoring and fault early warning prediction method for the operational status of steam turbine sliding pin systems
+        language: en
+        venue: Measurement Science and Technology
+        reference: "016220"
+        role: 第三作者
+        status: 已发表
+        url: https://doi.org/10.1088/1361-6501/ad951b
+  - title: 会议论文
+    en:
+      title: Conference Papers
+    entries:
+      - title: An Early Warning Method for the Operating Status of Turbine Sliding Pin System Based on Multi-Step Time Series Prediction
+        language: en
+        venue: ICESEP 2024
+        role: 第二作者
+        status: 已发表
+      - title: Power System Operation Optimization Method of Combined Renewable Energy with Thermoelectric Units Considering Exergy Efficiency
+        language: en
+        venue: ICESEP 2024
+        role: 第三作者
+        status: 已发表
+  - title: 发明专利
+    en:
+      title: Invention Patents
+    entries:
+      - title: 基于间隙度量原理的加权预测控制方法
+        reference: CN117311152B
+        role: 第二发明人（学生一作）
+        status: 已授权
+        url: https://patents.google.com/patent/CN117311152B/zh
+        en:
+          title: Weighted Predictive Control Based on the Gap Metric
+      - title: 一种带约束的变椭圆集模型切换预测控制的计算方法
+        role: 学生一作
+        status: 实质审查中
+        en:
+          title: A Computational Method for Constrained Model-Switching Predictive Control Using Variable Ellipsoidal Sets
+      - title: 一种考虑多抽汽节点扰动折算的多级抽汽方式协调控制方法
+        role: 学生一作
+        status: 实质审查中
+        en:
+          title: Coordinated Control of Multistage Steam Extraction with Equivalent Disturbances at Multiple Extraction Points
+
+education:
+  - institution: 哈尔滨工业大学
+    program: 动力工程及工程热物理 · 硕士
+    period: "2023.08 起"
+    en:
+      program: Master's program in Power Engineering and Engineering Thermophysics
+      period: Started Aug 2023
+  - institution: 山东科技大学
+    program: 能源与动力工程 · 本科
+    period: "2019.07–2023.06"
+    en:
+      program: Bachelor's program in Energy and Power Engineering
+
+activities:
+  - title: 学院研究生会学术交流部部长
+    institution: 哈尔滨工业大学
+    period: "2023.09–2024.09"
+    summary: 组织或协助邀请专家来院交流，承办学院学术沙龙及研究生职业培训等活动。
+    en:
+      title: Head of Academic Exchange, Graduate Student Association (School Level)
+      summary: Coordinated or helped arrange expert visits and organized school-level academic seminars and graduate career training activities.
+  - title: 校自强社部长
+    institution: 山东科技大学
+    period: "2020.09–2021.08"
+    summary: 组织「善行 100」等公益活动，获「优秀志愿者」和「善行校园传播大使」称号。
+    en:
+      title: Department Head, University Self-Reliance Society
+      summary: Organized volunteer activities including the “Shanxing 100” (Good Deeds 100) initiative, and received the Outstanding Volunteer and Campus Ambassador for Good Deeds titles.
+
+honors:
+  - title: 优秀学生
+    institution: 哈尔滨工业大学
+    year: "2024"
+    en:
+      title: Outstanding Student
+  - title: 一等学业奖学金
+    institution: 哈尔滨工业大学
+    year: "2024"
+    en:
+      title: First-Class Academic Scholarship
+  - title: 二等学业奖学金
+    institution: 哈尔滨工业大学
+    year: "2023"
+    en:
+      title: Second-Class Academic Scholarship
+  - title: 学业奖学金
+    institution: 山东科技大学
+    year: "2022"
+    en:
+      title: Academic Scholarship
+
+skills:
+  - title: 数据分析与优化
+    summary: 使用 Python 和 PyTorch 进行数据挖掘、深度学习及建模优化。
+    en:
+      title: Data Analysis and Optimization
+      summary: Use Python and PyTorch for data mining, deep learning, modeling, and optimization.
+  - title: 仿真与工程工具
+    summary: 使用 MATLAB / Simulink 开展建模仿真与控制优化，具备 Ansys、CAD 和 SolidWorks 基础。
+    en:
+      title: Simulation and Engineering Tools
+      summary: Use MATLAB and Simulink for modeling, simulation, and control optimization, with foundational knowledge of Ansys, CAD, and SolidWorks.
+  - title: 语言与证书
+    summary: 大学英语六级、普通话二级甲等。
+    en:
+      title: Languages and Certificates
+      summary: College English Test Band 6 (CET-6) and Putonghua Proficiency Test Level II, Grade A.

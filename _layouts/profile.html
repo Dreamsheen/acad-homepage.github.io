@@ -1,0 +1,101 @@
+---
+layout: default
+---
+{% assign language = page.lang | default: site.lang %}
+{% assign labels = site.data.languages[language] %}
+{% assign profile = site.data.profile %}
+
+<section id="overview" aria-label="{{ labels.overview | escape }}">
+  <div class="intro-summary">{{ content }}</div>
+  <h2 class="section-heading">{{ labels.research_interests | escape }}</h2>
+  <ul class="interest-list">
+    {% for interest in profile.research_interests %}
+    {% assign copy = interest[language] | default: interest %}
+    <li><strong>{{ copy.title | default: interest.title | escape }}</strong>{{ labels.detail_separator }}{{ copy.summary | default: interest.summary | escape }}</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="projects" class="profile-section" aria-labelledby="projects-heading">
+  <h2 id="projects-heading" class="section-heading">{{ labels.projects | escape }}</h2>
+  <ul class="project-list">
+    {% for project in profile.projects %}
+    {% assign copy = project[language] | default: project %}
+    {% assign methods = copy.methods | default: project.methods %}
+    <li>
+      <h3>{{ copy.title | default: project.title | escape }}</h3>
+      <p class="entry-meta">{{ copy.period | default: project.period | escape }} · {{ labels.roles[project.role] | default: project.role | escape }}</p>
+      <p>{{ copy.summary | default: project.summary | escape }}</p>
+      <p><strong>{{ labels.contribution | escape }}</strong> {{ copy.contribution | default: project.contribution | escape }}</p>
+      {% if methods %}
+      <p class="entry-meta"><strong>{{ labels.methods | escape }}</strong> {{ methods | join: labels.list_separator | escape }}</p>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="research" class="profile-section" aria-labelledby="research-heading">
+  <h2 id="research-heading" class="section-heading">{{ labels.research_outputs | escape }}</h2>
+  {% for group in profile.research_outputs %}
+  {% assign group_copy = group[language] | default: group %}
+  <h3>{{ group_copy.title | default: group.title | escape }}</h3>
+  <ul class="output-list">
+    {% for output in group.entries %}
+    {% assign copy = output[language] | default: output %}
+    {% assign output_title = copy.title | default: output.title %}
+    {% assign output_venue = copy.venue | default: output.venue %}
+    {% assign output_language = output.language | default: language %}
+    <li>
+      <p class="output-title" lang="{{ output_language | escape }}">
+        {% if output.url %}<a href="{{ output.url | escape }}">{{ output_title | escape }}</a>{% else %}{{ output_title | escape }}{% endif %}
+      </p>
+      <p class="entry-meta">
+        {% if output_venue %}<span lang="{{ output_language | escape }}">{{ output_venue | escape }}</span> · {% endif %}
+        {% if output.reference %}{{ output.reference | escape }} · {% endif %}
+        {{ labels.roles[output.role] | default: output.role | escape }} · {{ labels.statuses[output.status] | default: output.status | escape }}
+      </p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
+
+<section id="education" class="profile-section" aria-labelledby="education-heading">
+  <h2 id="education-heading" class="section-heading">{{ labels.education_and_service | escape }}</h2>
+  <h3>{{ labels.education | escape }}</h3>
+  <ul class="record-list">
+    {% for degree in profile.education %}
+    {% assign copy = degree[language] | default: degree %}
+    <li><span class="entry-meta">{{ copy.period | default: degree.period | escape }}</span> <strong>{{ labels.institutions[degree.institution] | default: degree.institution | escape }}</strong>{{ labels.detail_separator }}{{ copy.program | default: degree.program | escape }}</li>
+    {% endfor %}
+  </ul>
+  <h3>{{ labels.campus_service | escape }}</h3>
+  <ul class="record-list">
+    {% for activity in profile.activities %}
+    {% assign copy = activity[language] | default: activity %}
+    <li>
+      <p><span class="entry-meta">{{ activity.period | escape }}</span> <strong>{{ copy.title | default: activity.title | escape }}</strong> · {{ labels.institutions[activity.institution] | default: activity.institution | escape }}</p>
+      <p>{{ copy.summary | default: activity.summary | escape }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="honors" class="profile-section" aria-labelledby="honors-heading">
+  <h2 id="honors-heading" class="section-heading">{{ labels.honors_and_skills | escape }}</h2>
+  <h3>{{ labels.honors | escape }}</h3>
+  <ul class="record-list">
+    {% for honor in profile.honors %}
+    {% assign copy = honor[language] | default: honor %}
+    <li><span class="entry-meta">{{ honor.year | escape }}</span> {{ copy.title | default: honor.title | escape }} · {{ labels.institutions[honor.institution] | default: honor.institution | escape }}</li>
+    {% endfor %}
+  </ul>
+  <h3>{{ labels.skills | escape }}</h3>
+  <ul class="record-list">
+    {% for skill in profile.skills %}
+    {% assign copy = skill[language] | default: skill %}
+    <li><strong>{{ copy.title | default: skill.title | escape }}</strong>{{ labels.detail_separator }}{{ copy.summary | default: skill.summary | escape }}</li>
+    {% endfor %}
+  </ul>
+</section>

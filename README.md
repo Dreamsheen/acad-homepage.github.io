@@ -13,6 +13,8 @@ AcadHomepage
 
 <p align="center">A Modern and Responsive Academic Personal Homepage</p>
 
+[李梦辉个人学术主页维护与简历完善指南](./docs/个人学术主页维护与简历完善指南.md)
+
 <p align="center">
     <br>
     <img src="docs/screenshot.png" width="100%"/>

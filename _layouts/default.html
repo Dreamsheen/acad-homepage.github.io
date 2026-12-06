@@ -1,33 +1,42 @@
 ---
-layout: compress
 ---
-
+{%- assign language = page.lang | default: site.lang -%}
+{%- assign labels = site.data.languages[language] | default: site.data.languages[site.lang] -%}
+{%- assign base_path = "/" | relative_url -%}
+{%- assign homepage_path = page.asset_root | default: base_path -%}
+{%- assign author_name = site.author.name -%}
+{%- if language == "en" -%}
+  {%- assign author_name = site.author.name_en | default: author_name -%}
+{%- endif -%}
+{%- if page.url == labels.path -%}
+  {%- assign profile_page = true -%}
+  {%- assign section_path = "" -%}
+{%- else -%}
+  {%- assign profile_page = false -%}
+  {%- assign profile_index = labels.path | remove_first: "/" | append: "index.html" -%}
+  {%- assign section_path = homepage_path | append: profile_index -%}
+{%- endif -%}
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{{ language | escape }}">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if profile_page %}<script src="{{ homepage_path }}assets/js/language-switch.js" defer></script>{% endif %}
   </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
+  <body class="academic-homepage" id="top">
+    <a class="skip-link" href="#main">{{ labels.skip_to_content | escape }}</a>
     {% include masthead.html %}
 
-    <div id="main" role="main">
+    <main id="main" tabindex="-1">
       {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
+      <article class="page">
+        {{ content }}
       </article>
-    </div>
+    </main>
 
-    {% include scripts.html %}
-
+    <footer class="profile-footer">
+      <span>{{ author_name | escape }} · {{ labels.site_label | escape }}</span>
+      <a href="#top">{{ labels.back_to_top | escape }}</a>
+    </footer>
   </body>
 </html>

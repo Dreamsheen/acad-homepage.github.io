@@ -1,0 +1,356 @@
+html {
+  font-size: 100%;
+}
+
+.academic-homepage {
+  --ink: #2b343b;
+  --muted: #56616a;
+  --link: #18549a;
+  --line: #e6e8eb;
+  --gutter: clamp(1rem, 2.4vw, 2rem);
+
+  background: #fff;
+  color: var(--ink);
+  font: 1rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+
+  &:lang(en) {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+
+  h1, h2, h3 {
+    color: inherit;
+    font-family: inherit;
+  }
+
+  a {
+    color: var(--link);
+    text-underline-offset: .16em;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 3px;
+  }
+
+  .skip-link {
+    position: fixed;
+    z-index: 30;
+    top: .5rem;
+    left: var(--gutter);
+    padding: .4rem .6rem;
+    background: #fff;
+    transform: translateY(-180%);
+
+    &:focus {
+      transform: none;
+    }
+  }
+
+  .masthead {
+    animation: none;
+    background: #fff;
+    border-color: var(--line);
+  }
+
+  .masthead__inner-wrap, #main, .profile-footer {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .masthead__inner-wrap::after, #main::after {
+    display: none;
+  }
+
+  .masthead__inner-wrap {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .1rem 1.75rem;
+    padding-block: .15rem;
+    font-family: inherit;
+    font-size: .875rem;
+  }
+
+  .site-brand, .masthead__menu a {
+    display: block;
+    padding-block: .55rem;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover, &:focus-visible {
+      color: var(--link);
+      text-decoration: underline;
+    }
+  }
+
+  .site-brand {
+    font-weight: 700;
+  }
+
+  .masthead__menu {
+    min-width: 0;
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 1.3rem;
+    }
+
+    li {
+      margin: 0;
+    }
+  }
+
+  .language-switch {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: .6rem;
+    white-space: nowrap;
+
+    [aria-current="page"] {
+      font-weight: 700;
+    }
+
+    > * + * {
+      padding-inline-start: .6rem;
+      border-inline-start: 1px solid var(--line);
+    }
+
+    a {
+      text-decoration: underline;
+    }
+  }
+
+  #main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: clamp(1.25rem, 2.5vw, 2rem);
+    animation: none;
+  }
+
+  #main, .page > section {
+    scroll-margin-top: 3.7rem;
+  }
+
+  .page, .sidebar {
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    float: none;
+    transform: none;
+  }
+
+  .page {
+    flex: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .author-profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .profile-portrait {
+    display: block;
+    flex: none;
+    width: 5rem;
+    height: 5rem;
+    padding: 3px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .profile-name {
+    margin: 0;
+    font-size: 1.3rem;
+    line-height: 1.3;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  .profile-identity p, .profile-links li {
+    margin: 0;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: .9rem;
+    line-height: 1.55;
+  }
+
+  .profile-identity .profile-institution {
+    margin-top: .42rem;
+  }
+
+  .profile-links {
+    margin: .6rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .intro-summary {
+    margin: 0 0 .8rem;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  .profile-section {
+    margin-top: 1.55rem;
+  }
+
+  .section-heading {
+    margin: 0 0 .65rem;
+    padding-bottom: .35rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.28rem;
+    font-weight: 650;
+    line-height: 1.4;
+  }
+
+  .page h3 {
+    margin: 1rem 0 .4rem;
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+
+  .page ul {
+    margin: 0;
+    padding-inline-start: 1.35rem;
+  }
+
+  .page li {
+    margin: .3rem 0;
+  }
+
+  .page li p {
+    margin: .2rem 0 0;
+  }
+
+  .project-list > li + li, .output-list > li + li {
+    margin-top: .9rem;
+  }
+
+  .project-list h3 {
+    margin: 0;
+  }
+
+  .project-list p > strong {
+    margin-inline-end: .25em;
+  }
+
+  .entry-meta {
+    color: var(--muted);
+    font-size: .875rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .output-title {
+    font-weight: 600;
+  }
+
+  .output-title a, .profile-links a {
+    text-decoration: underline;
+  }
+
+  .profile-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .4rem 1rem;
+    margin-top: 2rem;
+    padding-block: .75rem 1.4rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .875rem;
+  }
+}
+
+@media (min-width: 47rem) {
+  .academic-homepage {
+    #main {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: clamp(1.75rem, 3.5vw, 3rem);
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 3.9rem;
+      flex: 0 0 10rem;
+    }
+
+    .author-profile {
+      display: block;
+    }
+
+    .profile-portrait {
+      width: 8.75rem;
+      height: 8.75rem;
+      margin-bottom: .75rem;
+    }
+  }
+}
+
+@media (max-width: 54.99rem) {
+  .academic-homepage {
+    .masthead {
+      position: static;
+    }
+
+    .masthead__inner-wrap {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: flex-start;
+      column-gap: 1rem;
+    }
+
+    .masthead__menu {
+      grid-area: 2 / 1 / auto / -1;
+    }
+
+    .language-switch {
+      grid-area: 1 / 2;
+      align-self: center;
+    }
+
+    .masthead__menu ul {
+      column-gap: .85rem;
+    }
+
+    #main, .page > section {
+      scroll-margin-top: .8rem;
+    }
+  }
+}
+
+@media print {
+  .academic-homepage {
+    #main {
+      display: block;
+      padding: 0;
+    }
+
+    .sidebar {
+      position: static;
+      margin-bottom: 1rem;
+    }
+
+    .profile-portrait, .skip-link, .profile-footer {
+      display: none;
+    }
+
+    .page li {
+      break-inside: avoid;
+    }
+  }
+}
