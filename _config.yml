@@ -11,14 +11,14 @@ author:
   name: 李梦辉
   name_en: Menghui Li
   avatar: images/menghui-li.jpg
-  bio: 动力工程及工程热物理
-  bio_en: Power Engineering and Engineering Thermophysics
+  bio: 智能科学与技术
+  bio_en: Intelligent Science and Technology
   employer: 哈尔滨工业大学
   # 以下字段填写后才会在侧栏显示。cv 使用仓库相对路径，如 files/menghui-li-cv.pdf。
-  email:
+  email: Dream-Sheen@outlook.com
   googlescholar:
   orcid:
-  github:
+  github: https://github.com/Dreamsheen
   cv:
 
 include:
