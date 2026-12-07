@@ -140,11 +140,11 @@ research_outputs:
 
 education:
   - institution: 哈尔滨工业大学
-      program: 智能科学与技术 · 博士
+    program: 智能科学与技术 · 博士
+    period: "2026.3 – Now"
+    en:
+      program: PhD's Program in Intelligent Science and Technology
       period: "2026.3 – Now"
-      en:
-        program: PhD's Program in Intelligent Science and Technology
-        period: "2026.3 – Now"
   - institution: 哈尔滨工业大学
     program: 动力工程及工程热物理 · 硕士
     period: "2023.08 – 2025.12"
