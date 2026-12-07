@@ -1,19 +1,16 @@
 research_interests:
-  - title: 综合能源系统调度优化
-    summary: 厂级热电联产、多级抽汽负荷分配与协调控制
+  - title: 多智能体深度强化学习
     en:
-      title: Optimal scheduling of integrated energy systems
-      summary: Plant-level cogeneration, load allocation across steam extraction stages, and coordinated control
-  - title: 源荷不确定性预测
-    summary: 风电出力、热负荷与海洋潮汐的时间序列预测
+      title: Multi-Agent Deep Reinforcement Learning
+  - title: 综合能源系统运行优化测
     en:
-      title: Forecasting under supply and demand uncertainty
-      summary: Time-series forecasting of wind power output, heating loads, and ocean tides
-  - title: 动力机械控制与故障诊断
-    summary: 循环冷却系统优化、汽轮机状态监测与故障预警
+      title: Operational Optimization of Integrated Energy Systems
+  - title: 博弈论
     en:
-      title: Power machinery control and fault diagnosis
-      summary: Optimization of circulating cooling systems, steam turbine condition monitoring, and early fault warning
+      title: Game Theory
+  - title: 世界模型（探索）
+    en:
+      title: World Model (Exploration)
 
 projects:
   - title: 沿海燃煤火电机组开式循环冷却系统节能优化方法研究
