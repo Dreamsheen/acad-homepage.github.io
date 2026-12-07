@@ -140,16 +140,23 @@ research_outputs:
 
 education:
   - institution: 哈尔滨工业大学
+      program: 智能科学与技术 · 博士
+      period: "2026.3 – Now"
+      en:
+        program: PhD's Program in Intelligent Science and Technology
+        period: "2026.3 – Now"
+  - institution: 哈尔滨工业大学
     program: 动力工程及工程热物理 · 硕士
-    period: "2023.08 起"
+    period: "2023.08 – 2025.12"
     en:
       program: Master's program in Power Engineering and Engineering Thermophysics
-      period: Started Aug 2023
+      period: "2023.08 – 2025.12"
   - institution: 山东科技大学
     program: 能源与动力工程 · 本科
     period: "2019.07–2023.06"
     en:
       program: Bachelor's program in Energy and Power Engineering
+      period: "2019.07–2023.06"
 
 activities:
   - title: 学院研究生会学术交流部部长
